@@ -1,0 +1,33 @@
+.ghibli-card {
+  margin: 10px;
+  background-color: rgb(255, 230, 244);
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.show-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: bold;
+  color: #6b4f3f;
+}
+
+.show-genre {
+  margin-top: 4px;
+  font-size: 14px;
+  color: #8a6f5a;
+}
+
+.show-synopsis {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #5a4638;
+  line-height: 1.5;
+}
+
+.show-characters {
+  margin-top: 12px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #6b4f3f;
+}
